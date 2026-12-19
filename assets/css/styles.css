@@ -490,6 +490,51 @@ footer{background:#052A1C;color:var(--muted-on-dark);padding:54px 0 30px}
 .brand-logo-img{height:38px;width:auto;display:block}
 .foot-col .brand-logo-img{height:50px;margin-bottom:10px}
 
+/* ===================== FICHE PRODUIT (applications / prestations) ===================== */
+.app-hero{background:var(--navy);color:#fff;padding:54px 0 64px}
+.app-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.back-link{display:inline-block;color:var(--muted-on-dark);font-size:.86rem;margin-bottom:18px;transition:color .2s}
+.back-link:hover{color:#fff}
+.app-hero-head{display:flex;align-items:center;gap:16px;margin-top:14px}
+.app-hero-logo{width:64px;height:64px;border-radius:14px;object-fit:contain;background:#fff;padding:8px}
+.app-hero-head h1{color:#fff;font-size:clamp(1.9rem,3.6vw,2.6rem);margin-top:4px}
+.app-hero-lede{color:var(--muted-on-dark);font-size:1.04rem;margin:20px 0 16px;max-width:52ch}
+.app-hero .badges{margin-bottom:22px}
+.app-hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.btn-ghost-light{background:transparent;color:#fff;border:1px solid var(--line)}
+.btn-ghost-light:hover{border-color:var(--sky-light);background:rgba(255,255,255,.06)}
+.btn-outline{background:transparent;color:var(--ink);border:1px solid var(--line-dark)}
+.btn-outline:hover{border-color:var(--sky);color:var(--sky)}
+.app-hero-weblink{display:inline-block;color:var(--sky-light);font-size:.9rem;font-weight:500}
+.app-hero-weblink:hover{text-decoration:underline}
+.app-hero-visual{background:#fff;border-radius:18px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.app-hero-visual img{border-radius:10px}
+
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:38px}
+.check-col{display:flex;flex-direction:column;gap:20px}
+.check-item{display:flex;align-items:flex-start;gap:12px;font-size:.98rem}
+.check-item svg{width:20px;height:20px;flex:none;stroke:var(--sky);margin-top:2px}
+
+.video-placeholder{margin-top:38px;aspect-ratio:16/7;border-radius:18px;border:1.5px dashed var(--line);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--muted-on-dark)}
+.video-placeholder svg{width:48px;height:48px;stroke:var(--sky-light)}
+.video-placeholder p{font-size:.92rem}
+
+.version-list{display:flex;flex-direction:column;gap:14px;margin-top:34px}
+.version-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
+  background:#fff;border:1px solid var(--line-dark);border-radius:var(--radius);padding:22px 26px}
+.version-row-current{border-color:var(--sky);box-shadow:0 14px 34px rgba(0,145,94,.1)}
+.version-info{display:flex;flex-direction:column;gap:4px}
+.version-tag{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.1rem}
+.version-date{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.version-links{display:flex;gap:10px;flex-wrap:wrap}
+
+@media(max-width:900px){
+  .app-hero-grid{grid-template-columns:1fr;gap:34px}
+  .app-hero-visual{order:-1}
+  .check-grid{grid-template-columns:1fr;gap:20px}
+}
+
 /* ===================== HERO CARROUSEL ===================== */
 .hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% center;
   z-index:0;opacity:0;transition:opacity 1.1s ease}
