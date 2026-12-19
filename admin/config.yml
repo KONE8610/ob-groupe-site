@@ -22,12 +22,23 @@ collections:
             label_singular: "Actualité"
             summary: "{{title}}"
             fields:
+              - { label: "Date de publication", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - label: "Catégorie"
+                name: "category"
+                widget: "select"
+                options:
+                  - { label: "Applications", value: "applications" }
+                  - { label: "Formations & webinaires", value: "formations" }
+                  - { label: "Recrutement", value: "recrutement" }
+                  - { label: "Réalisations & chantiers", value: "realisations" }
               - { label: "Badge (haut de l'image)", name: "badge", widget: "string" }
-              - { label: "Étiquette date", name: "date_label", widget: "string" }
+              - { label: "Mettre à la une (en grand en haut)", name: "featured", widget: "boolean", default: false, required: false }
+              - { label: "Date de l'événement (texte libre, optionnel)", name: "date_label", widget: "string", required: false }
+              - { label: "Résumé court (affiché sur la carte)", name: "summary", widget: "text", required: false }
               - { label: "Titre", name: "title", widget: "string" }
               - { label: "Image", name: "image", widget: "image", media_folder: "assets/img", public_folder: "assets/img" }
               - { label: "Texte alternatif de l'image", name: "image_alt", widget: "string", required: false }
-              - { label: "Texte", name: "body", widget: "text" }
+              - { label: "Texte complet", name: "body", widget: "text" }
               - { label: "Bouton principal — libellé", name: "cta_primary_label", widget: "string", required: false }
               - { label: "Bouton principal — lien", name: "cta_primary_url", widget: "string", required: false }
               - { label: "Bouton secondaire — libellé", name: "cta_secondary_label", widget: "string", required: false }
@@ -61,7 +72,7 @@ collections:
               - { label: "Étiquette catégorie affichée", name: "cat_label", widget: "string" }
               - { label: "Étiquette date", name: "date_label", widget: "string" }
               - { label: "Titre", name: "title", widget: "string" }
-              - { label: "Texte", name: "body", widget: "text" }
+              - { label: "Texte complet", name: "body", widget: "text" }
               - { label: "Image", name: "image", widget: "image", media_folder: "assets/img/media", public_folder: "assets/img/media" }
               - { label: "Texte alternatif de l'image", name: "alt", widget: "string", required: false }
 
