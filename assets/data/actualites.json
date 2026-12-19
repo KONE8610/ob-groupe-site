@@ -1,19 +1,6 @@
 {
   "items": [
     {
-      "badge": "Webinaire",
-      "date_label": "11 et 13 octobre 2026 · 18h–19h et 20h–21h",
-      "title": "INSTRUMENTATION INDUSTRIELLE : comprendre pour mieux performer",
-      "image": "assets/img/uploads/webinaire-ob-groupe.jpeg",
-      "body": "🚀 Webinaire Gratuit : Maîtrisez l'Instrumentation Industrielle !\nTechniciens, ingénieurs et acteurs du secteur industriel, optimisez vos performances et la fiabilité de vos mesures. OB Groupe vous donne rendez-vous pour une session pratique et stratégique :\n📌 Thème : Instrumentation industrielle : comprendre pour mieux performer\n📅 Dates : 11 et 13 octobre 2026\n📍 Lieu : En ligne via Google Meet\n🎟️ Accès : 100 % gratuit\n👉 Comment participer ? * Scannez directement le QR code sur l'affiche\n * Envoyez un e-mail à : contact@ob-groupe.net * Écrivez-nous sur WhatsApp au : 0575077348\nLes places sont limitées, réservez la vôtre dès maintenant !\n#Instrumentation #Industrie #Webinaire #FormationPro #MaintenanceIndustrielle #OBGroupe",
-      "cta_primary_url": "https://formations-ob-groupe.web.app/formation-inscription.html?formation=ZUhDWkAa5SrSGS5EskAw",
-      "cta_primary_label": "S'inscrire au webinaire",
-      "image_alt": "WEBINAIRE sur l'instrumentation industrielle",
-      "date": "2026-10-11",
-      "category": "formations",
-      "summary": "Webinaire gratuit en ligne (Google Meet) : instrumentation industrielle, comprendre pour mieux performer."
-    },
-    {
       "body": "OB GROUPE lance <strong>Tardy Pro</strong>, une application web et mobile qui centralise tout le parc technique de machines ou appareils — exemple : climatisation, froid, énergie — pour piloter la maintenance au lieu de la subir : score de risque de panne, homogénéité des chambres froides, suivi de consommation énergétique et interventions en temps réel.",
       "cta_primary_url": "https://tardypro.ob-groupe.net",
       "date_label": "",
