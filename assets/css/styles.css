@@ -571,3 +571,20 @@ footer{background:#052A1C;color:var(--muted-on-dark);padding:54px 0 30px}
 /* actualités : images entières (affiches, logos) sans rognage */
 .news-card .nc-media{background:var(--paper)}
 .news-card .nc-media img{object-fit:contain}
+
+/* bandeau de vœux */
+.greet-bar{display:block;background:var(--orange);color:#fff;text-align:center;padding:10px 16px;font-size:.9rem;font-weight:500}
+.greet-bar:hover{background:#e0741a}
+
+/* nav : pas de retour à la ligne, compacte sur écrans moyens */
+.nav-links a,.nav-links .btn{white-space:nowrap}
+.brand{flex:none}
+@media(min-width:901px) and (max-width:1320px){
+  .nav-links{gap:14px}
+  .nav-links a{font-size:.86rem}
+  .nav-links .btn{padding:10px 14px}
+}
+@media(min-width:901px) and (max-width:1120px){
+  .nav-phone{display:none!important}
+  .nav-links{gap:12px}
+}

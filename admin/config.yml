@@ -31,6 +31,7 @@ collections:
                   - { label: "Formations & webinaires", value: "formations" }
                   - { label: "Recrutement", value: "recrutement" }
                   - { label: "Réalisations & chantiers", value: "realisations" }
+                  - { label: "Vie de l'entreprise", value: "entreprise" }
               - { label: "Badge (haut de l'image)", name: "badge", widget: "string" }
               - { label: "Mettre à la une (en grand en haut)", name: "featured", widget: "boolean", default: false, required: false }
               - { label: "Date de l'événement (texte libre, optionnel)", name: "date_label", widget: "string", required: false }

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "date": "2027-01-01",
+      "category": "entreprise",
+      "badge": "Bonne année 2027",
+      "featured": true,
+      "date_label": "",
+      "title": "Bonne et heureuse année 2027 !",
+      "image": "assets/img/uploads/voeux-2027-ob-groupe.png",
+      "image_alt": "Affiche de vœux OB GROUPE 2027",
+      "summary": "Le message de vœux de toute l'équipe OB GROUPE à ses clients, partenaires et collaborateurs.",
+      "body": "À l'aube de cette nouvelle année, toute l'équipe d'OB GROUPE adresse ses vœux les plus sincères à ses clients, partenaires et collaborateurs.\nNous vous souhaitons une année 2027 de santé, de réussite et de belles réalisations.\nMerci pour la confiance que vous nous accordez : elle nous pousse à toujours mieux faire, sur le terrain comme dans nos solutions numériques. Fiabilité de vos installations, proximité et exigence technique resteront nos priorités.\nEnsemble, allons plus loin.\n\nLa direction et toute l'équipe OB GROUPE",
+      "cta_primary_label": "Télécharger l'affiche",
+      "cta_primary_url": "assets/img/uploads/voeux-2027-ob-groupe.png",
+      "cta_secondary_label": "",
+      "cta_secondary_url": ""
+    },
+    {
       "body": "OB GROUPE lance <strong>Tardy Pro</strong>, une application web et mobile qui centralise tout le parc technique de machines ou appareils — exemple : climatisation, froid, énergie — pour piloter la maintenance au lieu de la subir : score de risque de panne, homogénéité des chambres froides, suivi de consommation énergétique et interventions en temps réel.",
       "cta_primary_url": "https://tardypro.ob-groupe.net",
       "date_label": "",

@@ -8,7 +8,8 @@
     applications: 'Applications',
     formations: 'Formations & webinaires',
     recrutement: 'Recrutement',
-    realisations: 'Réalisations & chantiers'
+    realisations: 'Réalisations & chantiers',
+    entreprise: 'Vie de l\'entreprise'
   };
 
   function esc(s) {
