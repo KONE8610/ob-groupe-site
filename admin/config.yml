@@ -94,3 +94,11 @@ collections:
           - { label: "Corps de métier — Instrumentation", name: "domaine-instrumentation", widget: "image", media_folder: "assets/img", public_folder: "assets/img" }
           - { label: "Corps de métier — Sécurité électronique", name: "domaine-securite", widget: "image", media_folder: "assets/img", public_folder: "assets/img" }
           - { label: "Corps de métier — Solutions numériques", name: "domaine-numerique", widget: "image", media_folder: "assets/img", public_folder: "assets/img" }
+          - { label: "Valeur — Excellence", name: "valeur-excellence", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Intégrité", name: "valeur-integrite", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Innovation", name: "valeur-innovation", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Professionnalisme", name: "valeur-professionnalisme", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Sécurité", name: "valeur-securite", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Satisfaction client", name: "valeur-satisfaction", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Esprit d'équipe", name: "valeur-equipe", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
+          - { label: "Valeur — Développement durable", name: "valeur-durable", widget: "image", media_folder: "assets/img", public_folder: "assets/img", required: false }
